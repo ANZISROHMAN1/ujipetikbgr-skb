@@ -1450,8 +1450,8 @@ html_content = f'''<!DOCTYPE html>
           <div class="panel-subtitle">Status penyelesaian sampling pasang sambungan baru per wilayah service area</div>
         </div>
         <div style="display: flex; gap: 8px;">
-          <span class="badge badge-success">8 SA Selesai (100%)</span>
-          <span class="badge badge-danger">4 SA Tertinggal</span>
+          <span class="badge badge-success" id="sa-done-badge">8 SA Selesai (100%)</span>
+          <span class="badge badge-danger" id="sa-pending-badge">4 SA Tertinggal</span>
         </div>
       </div>
       <div class="sa-matrix-grid" id="sa-matrix-container"></div>
@@ -2494,8 +2494,11 @@ function renderOverviewCharts() {{
   const saContainer = document.getElementById('sa-matrix-container');
   if (saContainer && DATA.psb.sa_summary) {{
     let saHtml = '';
+    let doneCount = 0;
+    let pendingCount = 0;
     DATA.psb.sa_summary.forEach(sa => {{
       const isDone = sa.saldo === 0;
+      if (isDone) doneCount++; else pendingCount++;
       const tileClass = isDone ? 'done' : 'pending';
       const statusText = isDone ? '100% TUNTAS' : sa.saldo + ' Saldo';
       const badgeClass = isDone ? 'badge-success' : 'badge-danger';
@@ -2518,6 +2521,10 @@ function renderOverviewCharts() {{
       `;
     }});
     saContainer.innerHTML = saHtml;
+    const elDoneBadge = document.getElementById('sa-done-badge');
+    const elPendingBadge = document.getElementById('sa-pending-badge');
+    if (elDoneBadge) elDoneBadge.textContent = `${{doneCount}} SA Selesai (100%)`;
+    if (elPendingBadge) elPendingBadge.textContent = `${{pendingCount}} SA Tertinggal`;
   }}
 }}
 
@@ -3024,17 +3031,42 @@ async function syncGoogleSheetsData(silent = false) {{
 
     if (newPsbSto.length > 0) {{
       DATA.psb.sto_list = newPsbSto;
-      
-      // Deteksi baris TOTAL resmi di Google Sheet (baris 38/39)
+
+      // Parse SA summary dari tabel kanan Google Sheet (kolom M..R / index 12..17)
+      const newPsbSa = [];
+      for (let r = 4; r < Math.min(psbRows.length, 22); r++) {{
+        const row = psbRows[r];
+        if (!row || !row.c) continue;
+        const saName = row.c[12] && row.c[12].v ? String(row.c[12].v).trim() : '';
+        if (saName && saName.toUpperCase() !== 'DISTRICT BOGOR' && saName.toUpperCase() !== 'SA') {{
+          const sSamp = Number(row.c[13] && row.c[13].v) || 0;
+          const sDone = Number(row.c[14] && row.c[14].v) || 0;
+          const sSaldo = Number(row.c[15] && row.c[15].v) || 0;
+          const sQc = Number(row.c[16] && row.c[16].v) || 0;
+          const sAch = Number(row.c[17] && row.c[17].v) || 0;
+          newPsbSa.push({{
+            sa: saName,
+            sampling: sSamp,
+            done: sDone,
+            saldo: sSaldo,
+            qc: Math.round(sQc * 10000) / 100,
+            ach: Math.round(sAch * 10000) / 100
+          }});
+        }}
+      }}
+      if (newPsbSa.length > 0) DATA.psb.sa_summary = newPsbSa;
+
+      // Deteksi baris TOTAL resmi di Google Sheet (mendukung Done = 0 di awal bulan)
       let officialTotal = null;
       for (let r = psbRows.length - 1; r >= 30; r--) {{
         const row = psbRows[r];
         if (!row || !row.c) continue;
-        const samp = Number(row.c[6] && row.c[6].v);
-        const done = Number(row.c[7] && row.c[7].v);
-        const saldo = Number(row.c[8] && row.c[8].v);
-        if (samp > 50 && done > 0) {{
-          const qc = Number(row.c[9] && row.c[9].v) || (done / samp);
+        const stoCell = row.c[5] && row.c[5].v ? String(row.c[5].v).trim() : '';
+        const samp = (row.c[6] && row.c[6].v !== null && row.c[6].v !== undefined) ? Number(row.c[6].v) : NaN;
+        const done = (row.c[7] && row.c[7].v !== null && row.c[7].v !== undefined) ? Number(row.c[7].v) : 0;
+        const saldo = (row.c[8] && row.c[8].v !== null && row.c[8].v !== undefined) ? Number(row.c[8].v) : 0;
+        if (!stoCell && !isNaN(samp) && samp > 50) {{
+          const qc = (row.c[9] && row.c[9].v !== null && row.c[9].v !== undefined) ? Number(row.c[9].v) : (samp > 0 ? done / samp : 0);
           officialTotal = {{
             sampling: samp,
             done: done,
@@ -3066,7 +3098,7 @@ async function syncGoogleSheetsData(silent = false) {{
 
     // Cache to localStorage
     try {{
-      localStorage.setItem('uji_petik_live_cache_v3', JSON.stringify({{ data: DATA, timestamp: Date.now() }}));
+      localStorage.setItem('uji_petik_live_cache_v4', JSON.stringify({{ data: DATA, timestamp: Date.now() }}));
     }} catch(e) {{}}
 
     // Update UI elements
@@ -3122,7 +3154,7 @@ window.addEventListener('DOMContentLoaded', () => {{
 
   // 1. Restore from localStorage cache if available
   try {{
-    const cached = localStorage.getItem('uji_petik_live_cache_v3');
+    const cached = localStorage.getItem('uji_petik_live_cache_v4');
     if (cached) {{
       const parsed = JSON.parse(cached);
       if (parsed && parsed.data) {{

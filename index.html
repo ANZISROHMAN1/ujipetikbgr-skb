@@ -1246,7 +1246,7 @@
         <div class="header-subtitle">
           <span>📍 District: <strong>BOGOR DAN SUKABUMI</strong></span>
           <span>•</span>
-          <span id="data-cutoff-label">📅 Data Cut-off: <strong id="cutoff-date-val">2026-11-26 06:32:32</strong></span>
+          <span id="data-cutoff-label">📅 Data Cut-off: <strong id="cutoff-date-val">2026-12-02 09:42:47</strong></span>
           <span>•</span>
           <span id="sync-status-badge" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: var(--success); background: rgba(16, 185, 129, 0.12); padding: 2px 8px; border-radius: 20px; font-weight: 700;">🟢 Live Google Sheet</span>
         </div>
@@ -1284,15 +1284,15 @@
     </button>
     <button class="nav-tab" onclick="switchTab('assurance')">
       <span>🛠️ Uji Petik Assurance</span>
-      <span class="badge" id="nav-badge-ass">93.87%</span>
+      <span class="badge" id="nav-badge-ass">96.17%</span>
     </button>
     <button class="nav-tab" onclick="switchTab('psb')">
       <span>📡 Uji Petik PSB</span>
-      <span class="badge" id="nav-badge-psb">89.36%</span>
+      <span class="badge" id="nav-badge-psb">0.0%</span>
     </button>
     <button class="nav-tab" onclick="switchTab('bottleneck')">
       <span>⚠️ Analisis Saldo & Bottleneck</span>
-      <span class="badge" id="nav-badge-saldo" style="background: rgba(239,68,68,0.25); color: #f87171;">26 Saldo</span>
+      <span class="badge" id="nav-badge-saldo" style="background: rgba(239,68,68,0.25); color: #f87171;">106 Saldo</span>
     </button>
     <button class="nav-tab" onclick="switchTab('pic')">
       <span>👤 Leaderboard PIC Area</span>
@@ -1309,15 +1309,15 @@
         <div class="radial-chart-wrapper">
           <svg viewBox="0 0 190 190">
             <circle class="radial-track" cx="95" cy="95" r="80"></circle>
-            <circle class="radial-fill" id="gauge-circle" cx="95" cy="95" r="80" style="stroke-dasharray: 502.65; stroke-dashoffset: 36.79;"></circle>
+            <circle class="radial-fill" id="gauge-circle" cx="95" cy="95" r="80" style="stroke-dasharray: 502.65; stroke-dashoffset: 149.24;"></circle>
           </svg>
           <div class="gauge-center-text">
-            <div class="gauge-percentage" id="kpi-gauge-pct">92.68%</div>
+            <div class="gauge-percentage" id="kpi-gauge-pct">70.31%</div>
             <div class="gauge-label">TARGET 100%</div>
           </div>
         </div>
         <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;" id="kpi-realisasi-sub">
-          Realisasi: <strong style="color: var(--success);">329</strong> dari <strong>355</strong> Sampling
+          Realisasi: <strong style="color: var(--success);">251</strong> dari <strong>357</strong> Sampling
         </div>
       </div>
 
@@ -1328,10 +1328,10 @@
             <div class="stat-card-icon" style="background: var(--primary-glow); color: var(--primary);">🎯</div>
           </div>
           <div>
-            <div class="stat-val" id="kpi-total-target">355</div>
+            <div class="stat-val" id="kpi-total-target">357</div>
             <div class="stat-subtext" id="kpi-target-subtext">
               <span>Assurance: <strong>261</strong></span>
-              <span>PSB: <strong>94</strong></span>
+              <span>PSB: <strong>96</strong></span>
             </div>
             <div class="stat-progress-bar">
               <div class="stat-progress-fill" style="width: 100%; background: var(--primary);"></div>
@@ -1345,13 +1345,13 @@
             <div class="stat-card-icon" style="background: var(--success-glow); color: var(--success);">✅</div>
           </div>
           <div>
-            <div class="stat-val" id="kpi-total-done" style="color: var(--success);">329</div>
+            <div class="stat-val" id="kpi-total-done" style="color: var(--success);">251</div>
             <div class="stat-subtext" id="kpi-done-subtext">
-              <span>Assurance: <strong>245</strong></span>
-              <span>PSB: <strong>84</strong></span>
+              <span>Assurance: <strong>251</strong></span>
+              <span>PSB: <strong>0</strong></span>
             </div>
             <div class="stat-progress-bar">
-              <div class="stat-progress-fill" id="kpi-done-bar" style="width: 92.68%; background: var(--success);"></div>
+              <div class="stat-progress-fill" id="kpi-done-bar" style="width: 70.31%; background: var(--success);"></div>
             </div>
           </div>
         </div>
@@ -1362,13 +1362,13 @@
             <div class="stat-card-icon" style="background: var(--danger-glow); color: var(--danger);">⏳</div>
           </div>
           <div>
-            <div class="stat-val" id="kpi-total-saldo" style="color: var(--danger);">26</div>
+            <div class="stat-val" id="kpi-total-saldo" style="color: var(--danger);">106</div>
             <div class="stat-subtext" id="kpi-saldo-subtext">
-              <span>Assurance: <strong>16</strong></span>
-              <span>PSB: <strong>10</strong></span>
+              <span>Assurance: <strong>10</strong></span>
+              <span>PSB: <strong>96</strong></span>
             </div>
             <div class="stat-progress-bar">
-              <div class="stat-progress-fill" id="kpi-saldo-bar" style="width: 7.32%; background: var(--danger);"></div>
+              <div class="stat-progress-fill" id="kpi-saldo-bar" style="width: 29.69%; background: var(--danger);"></div>
             </div>
           </div>
         </div>
@@ -1398,7 +1398,7 @@
         <div class="alert-icon-box">🚨</div>
         <div class="alert-text">
           <h4>Fokus Intervensi Saldo Tertinggal</h4>
-          <p>Dari total <strong id="alert-total-saldo">26 saldo</strong> tersisa di District Bogor & Sukabumi, segera selesaikan sebelum cut-off operasional.</p>
+          <p>Dari total <strong id="alert-total-saldo">106 saldo</strong> tersisa di District Bogor & Sukabumi, segera selesaikan sebelum cut-off operasional.</p>
         </div>
       </div>
       <button onclick="switchTab('bottleneck')" class="btn btn-outline" style="flex-shrink: 0;">
@@ -1433,8 +1433,8 @@
           <div class="panel-subtitle">Status penyelesaian sampling pasang sambungan baru per wilayah service area</div>
         </div>
         <div style="display: flex; gap: 8px;">
-          <span class="badge badge-success">8 SA Selesai (100%)</span>
-          <span class="badge badge-danger">4 SA Tertinggal</span>
+          <span class="badge badge-success" id="sa-done-badge">8 SA Selesai (100%)</span>
+          <span class="badge badge-danger" id="sa-pending-badge">4 SA Tertinggal</span>
         </div>
       </div>
       <div class="sa-matrix-grid" id="sa-matrix-container"></div>
@@ -1488,17 +1488,17 @@
     <div class="stat-cards-grid" style="margin-bottom: 24px;">
       <div class="stat-card">
         <div class="stat-card-header"><span class="stat-card-title">Target PSB</span><span>📡</span></div>
-        <div class="stat-val" id="psb-card-target">94</div>
+        <div class="stat-val" id="psb-card-target">96</div>
         <div class="stat-subtext" id="psb-card-subtarget">Total 34 STO di District Bogor</div>
       </div>
       <div class="stat-card">
         <div class="stat-card-header"><span class="stat-card-title">Done PSB</span><span>✅</span></div>
-        <div class="stat-val" id="psb-card-done" style="color: var(--success);">84</div>
-        <div class="stat-subtext" id="psb-card-ach">Capaian: 89.36%</div>
+        <div class="stat-val" id="psb-card-done" style="color: var(--success);">0</div>
+        <div class="stat-subtext" id="psb-card-ach">Capaian: 0.0%</div>
       </div>
       <div class="stat-card">
         <div class="stat-card-header"><span class="stat-card-title">Saldo PSB</span><span>⏳</span></div>
-        <div class="stat-val" id="psb-card-saldo" style="color: var(--danger);">10</div>
+        <div class="stat-val" id="psb-card-saldo" style="color: var(--danger);">96</div>
         <div class="stat-subtext" id="psb-card-subsaldo">Sisa order belum uji</div>
       </div>
       <div class="stat-card">
@@ -1725,30 +1725,30 @@ const DATA = {
     "title": "DASHBOARD MONITORING UJI PETIK DISTRICT BOGOR",
     "district": "BOGOR",
     "regional": "EASTERN JABOTABEK",
-    "refreshed_at": "2026-11-26 06:32:32",
+    "refreshed_at": "2026-12-02 09:42:47",
     "source_spreadsheet": "https://docs.google.com/spreadsheets/d/1iCLX_scRmLAMwKrjOS2FkasGwB2q8NOtfzjxxYol8Ow/edit"
   },
   "assurance": {
     "total": {
       "sampling": 261,
-      "saldo": 16,
-      "done": 245,
-      "ach": 93.87
+      "saldo": 10,
+      "done": 251,
+      "ach": 96.17
     },
     "groups": [
       {
         "name": "CIBINONG",
         "sampling": 67,
-        "saldo": 1,
-        "done": 66,
-        "ach": 98.51
+        "saldo": 0,
+        "done": 67,
+        "ach": 100.0
       },
       {
         "name": "KUJANG",
         "sampling": 104,
-        "saldo": 3,
-        "done": 101,
-        "ach": 97.12
+        "saldo": 0,
+        "done": 104,
+        "ach": 100.0
       },
       {
         "name": "SENTUL",
@@ -1760,9 +1760,9 @@ const DATA = {
       {
         "name": "SUKABUMI",
         "sampling": 40,
-        "saldo": 12,
-        "done": 28,
-        "ach": 70.0
+        "saldo": 10,
+        "done": 30,
+        "ach": 75.0
       }
     ],
     "sektors": [
@@ -1816,9 +1816,9 @@ const DATA = {
         "sektor": "SEKTOR - BOGOR - CILEUNGSI",
         "pic": "ADI MAULANA ATMADJA|16971601",
         "sampling": 12,
-        "saldo": 1,
-        "done": 11,
-        "ach": 91.67,
+        "saldo": 0,
+        "done": 12,
+        "ach": 100.0,
         "is_subtotal": false
       },
       {
@@ -1849,9 +1849,9 @@ const DATA = {
         "sektor": "SEKTOR - BOGOR - BOGOR 2",
         "pic": "ANGGA PUTRA INDRA|20930052",
         "sampling": 12,
-        "saldo": 1,
-        "done": 11,
-        "ach": 91.67,
+        "saldo": 0,
+        "done": 12,
+        "ach": 100.0,
         "is_subtotal": false
       },
       {
@@ -1860,9 +1860,9 @@ const DATA = {
         "sektor": "SEKTOR - BOGOR - BOGOR 3",
         "pic": "ANGGA PUTRA INDRA|20930053",
         "sampling": 11,
-        "saldo": 1,
-        "done": 10,
-        "ach": 90.91,
+        "saldo": 0,
+        "done": 11,
+        "ach": 100.0,
         "is_subtotal": false
       },
       {
@@ -1893,9 +1893,9 @@ const DATA = {
         "sektor": "SEKTOR - BOGOR - DRAMAGA",
         "pic": "RIFQI AL AMIN DESTYADI|20920726",
         "sampling": 14,
-        "saldo": 1,
-        "done": 13,
-        "ach": 92.86,
+        "saldo": 0,
+        "done": 14,
+        "ach": 100.0,
         "is_subtotal": false
       },
       {
@@ -2014,9 +2014,9 @@ const DATA = {
         "sektor": "SEKTOR - SUKABUMI - SUKABUMI 2",
         "pic": "RIZKI NOVIANDY FAJAR | 18920082",
         "sampling": 12,
-        "saldo": 2,
-        "done": 10,
-        "ach": 83.33,
+        "saldo": 0,
+        "done": 12,
+        "ach": 100.0,
         "is_subtotal": false
       }
     ],
@@ -2046,16 +2046,16 @@ const DATA = {
         "jml_gaul": 0,
         "jml_hvc": 32,
         "sampling": 12,
-        "sudah": 11,
-        "belum": 1,
-        "ok": 11,
+        "sudah": 12,
+        "belum": 0,
+        "ok": 12,
         "nok": 0,
         "dispatch_sudah": 12,
         "dispatch_belum": 0,
-        "eviden_proses": 1,
+        "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "status": "BELUM"
+        "status": "SUDAH"
       },
       {
         "no": 3,
@@ -2064,16 +2064,16 @@ const DATA = {
         "jml_gaul": 0,
         "jml_hvc": 33,
         "sampling": 11,
-        "sudah": 10,
-        "belum": 1,
-        "ok": 10,
+        "sudah": 11,
+        "belum": 0,
+        "ok": 11,
         "nok": 0,
         "dispatch_sudah": 11,
         "dispatch_belum": 0,
-        "eviden_proses": 1,
+        "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "status": "BELUM"
+        "status": "SUDAH"
       },
       {
         "no": 4,
@@ -2208,16 +2208,16 @@ const DATA = {
         "jml_gaul": 0,
         "jml_hvc": 46,
         "sampling": 12,
-        "sudah": 11,
-        "belum": 1,
-        "ok": 11,
+        "sudah": 12,
+        "belum": 0,
+        "ok": 12,
         "nok": 0,
         "dispatch_sudah": 12,
         "dispatch_belum": 0,
-        "eviden_proses": 1,
+        "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "status": "BELUM"
+        "status": "SUDAH"
       },
       {
         "no": 12,
@@ -2244,16 +2244,16 @@ const DATA = {
         "jml_gaul": 0,
         "jml_hvc": 74,
         "sampling": 14,
-        "sudah": 13,
-        "belum": 1,
-        "ok": 13,
+        "sudah": 14,
+        "belum": 0,
+        "ok": 14,
         "nok": 0,
         "dispatch_sudah": 14,
         "dispatch_belum": 0,
-        "eviden_proses": 1,
+        "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "status": "BELUM"
+        "status": "SUDAH"
       },
       {
         "no": 14,
@@ -2424,16 +2424,16 @@ const DATA = {
         "jml_gaul": 0,
         "jml_hvc": 38,
         "sampling": 12,
-        "sudah": 10,
-        "belum": 2,
-        "ok": 10,
+        "sudah": 12,
+        "belum": 0,
+        "ok": 12,
         "nok": 0,
         "dispatch_sudah": 12,
         "dispatch_belum": 0,
-        "eviden_proses": 2,
+        "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "status": "BELUM"
+        "status": "SUDAH"
       },
       {
         "no": 24,
@@ -2475,107 +2475,107 @@ const DATA = {
   },
   "psb": {
     "total": {
-      "sampling": 94,
-      "saldo": 10,
-      "done": 84,
-      "ach": 89.36
+      "sampling": 96,
+      "saldo": 96,
+      "done": 0,
+      "ach": 0.0
     },
     "sa_summary": [
       {
         "sa": "BOGOR",
-        "sampling": 5,
-        "done": 5,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 7,
+        "done": 0,
+        "saldo": 7,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "CIAPUS - PAGELARAN",
         "sampling": 4,
-        "done": 4,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 4,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "CIAWI - CISARUA",
-        "sampling": 13,
-        "done": 13,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 14,
+        "done": 0,
+        "saldo": 14,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "CIBADAK",
         "sampling": 15,
-        "done": 12,
-        "saldo": 3,
-        "qc": 80.0,
-        "ach": 80.0
+        "done": 0,
+        "saldo": 15,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "CIBINONG",
-        "sampling": 11,
-        "done": 11,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 13,
+        "done": 0,
+        "saldo": 13,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "CILEUNGSI",
-        "sampling": 8,
-        "done": 8,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 6,
+        "done": 0,
+        "saldo": 6,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "DRAMAGA",
-        "sampling": 10,
-        "done": 9,
-        "saldo": 1,
-        "qc": 90.0,
-        "ach": 90.0
+        "sampling": 11,
+        "done": 0,
+        "saldo": 11,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "GUNUNG PUTRI - CIANGSANA",
         "sampling": 4,
-        "done": 3,
-        "saldo": 1,
-        "qc": 75.0,
-        "ach": 75.0
+        "done": 0,
+        "saldo": 4,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "KEDUNG HALANG",
-        "sampling": 3,
-        "done": 3,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 2,
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "PARUNG - SEMPLAK",
-        "sampling": 9,
-        "done": 9,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 7,
+        "done": 0,
+        "saldo": 7,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "PASIR MAUNG",
         "sampling": 4,
-        "done": 4,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 4,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "sa": "SUKABUMI",
-        "sampling": 11,
-        "done": 6,
-        "saldo": 5,
-        "qc": 54.55,
-        "ach": 54.55
+        "sampling": 10,
+        "done": 0,
+        "saldo": 10,
+        "qc": 0.0,
+        "ach": 0.0
       }
     ],
     "sto_list": [
@@ -2585,244 +2585,233 @@ const DATA = {
         "pic": "ROBI ALDI - 25970026",
         "sto": "BJD",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "no": 2,
         "sa": "BOGOR",
         "pic": "RICKY FIRMANSYAH - 20930053",
         "sto": "BOO",
-        "sampling": 5,
-        "done": 5,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 7,
+        "done": 0,
+        "saldo": 7,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "no": 3,
-        "sa": "CILEUNGSI",
-        "pic": "ADI MAULANA ATMADJA - 16971601",
-        "sto": "CAU",
-        "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
-      },
-      {
-        "no": 4,
         "sa": "CIBADAK",
         "pic": "JANUAR FADLILLAH PURNAMA - 16911813",
         "sto": "CBD",
-        "sampling": 6,
-        "done": 3,
-        "saldo": 3,
-        "qc": 50.0,
-        "ach": 50.0
+        "sampling": 5,
+        "done": 0,
+        "saldo": 5,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 5,
+        "no": 4,
         "sa": "CIBINONG",
         "pic": "ROBI ALDI - 25970026",
         "sto": "CBI",
-        "sampling": 8,
-        "done": 8,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 9,
+        "done": 0,
+        "saldo": 9,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 6,
+        "no": 5,
         "sa": "CIBADAK",
         "pic": "JANUAR FADLILLAH PURNAMA - 16911813",
         "sto": "CCR",
-        "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 3,
+        "done": 0,
+        "saldo": 3,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 7,
+        "no": 6,
         "sa": "DRAMAGA",
         "pic": "DEDENG WAHYUDIN - 20930815",
         "sto": "CGD",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 8,
+        "no": 7,
         "sa": "CIAWI - CISARUA",
         "pic": "ABDUL AZIS - 16953899",
         "sto": "CJU",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 9,
+        "no": 8,
         "sa": "CIBADAK",
         "pic": "JANUAR FADLILLAH PURNAMA - 16911813",
         "sto": "CKB",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 10,
+        "no": 9,
         "sa": "CILEUNGSI",
         "pic": "ADI MAULANA ATMADJA - 16971601",
         "sto": "CLS",
-        "sampling": 5,
-        "done": 5,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 4,
+        "done": 0,
+        "saldo": 4,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 11,
+        "no": 10,
         "sa": "SUKABUMI",
         "pic": "FAUZAN ADZIMA - 16860876",
         "sto": "CMO",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 12,
+        "no": 11,
         "sa": "CIAPUS - PAGELARAN",
         "pic": "WAHYU MAULANA - 16932541",
         "sto": "CPS",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 13,
+        "no": 12,
         "sa": "CIAWI - CISARUA",
         "pic": "ABDUL AZIS - 16953899",
         "sto": "CRI",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 14,
+        "no": 13,
         "sa": "PARUNG - SEMPLAK",
         "pic": "HERI HERYANTO - 16881055",
         "sto": "CSE",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 15,
+        "no": 14,
         "sa": "GUNUNG PUTRI - CIANGSANA",
         "pic": "MUSTAR - 15886691",
         "sto": "CSN",
-        "sampling": 3,
-        "done": 2,
-        "saldo": 1,
-        "qc": 66.67,
-        "ach": 66.67
+        "sampling": 2,
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 16,
+        "no": 15,
         "sa": "CIAWI - CISARUA",
         "pic": "ABDUL AZIS - 16953899",
         "sto": "CSR",
         "sampling": 6,
-        "done": 6,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 6,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 17,
+        "no": 16,
         "sa": "PASIR MAUNG",
         "pic": "WAHYU HIDAYAT - 16932553",
         "sto": "CTR",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 18,
+        "no": 17,
         "sa": "CIAWI - CISARUA",
         "pic": "ABDUL AZIS - 16953899",
         "sto": "CWI",
-        "sampling": 4,
-        "done": 4,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 5,
+        "done": 0,
+        "saldo": 5,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 19,
+        "no": 18,
         "sa": "DRAMAGA",
         "pic": "DEDENG WAHYUDIN - 20930815",
         "sto": "DMG",
-        "sampling": 4,
-        "done": 4,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 5,
+        "done": 0,
+        "saldo": 5,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 20,
+        "no": 19,
         "sa": "GUNUNG PUTRI - CIANGSANA",
         "pic": "MUSTAR - 15886691",
         "sto": "GPI",
-        "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 2,
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 21,
+        "no": 20,
         "sa": "CILEUNGSI",
         "pic": "ADI MAULANA ATMADJA - 16971601",
         "sto": "JGL",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 22,
+        "no": 21,
         "sa": "CIBADAK",
         "pic": "JANUAR FADLILLAH PURNAMA - 16911813",
         "sto": "JPK",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 23,
+        "no": 22,
         "sa": "DRAMAGA",
         "pic": "DEDENG WAHYUDIN - 20930815",
         "sto": "JSA",
@@ -2833,114 +2822,125 @@ const DATA = {
         "ach": 0.0
       },
       {
-        "no": 24,
+        "no": 23,
         "sa": "KEDUNG HALANG",
         "pic": "IWAN SUPRIATNA - 16750343",
         "sto": "KHL",
-        "sampling": 3,
-        "done": 3,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "sampling": 2,
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 25,
+        "no": 24,
         "sa": "CIBADAK",
         "pic": "JANUAR FADLILLAH PURNAMA - 16911813",
         "sto": "KLU",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 26,
+        "no": 25,
         "sa": "DRAMAGA",
         "pic": "ADI MAULANA ATMADJA - 16971601",
         "sto": "LWL",
         "sampling": 4,
-        "done": 4,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 4,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 27,
+        "no": 26,
         "sa": "CIAPUS - PAGELARAN",
         "pic": "WAHYU MAULANA - 16932541",
         "sto": "PAG",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 28,
+        "no": 27,
         "sa": "PARUNG - SEMPLAK",
         "pic": "HERI HERYANTO - 16881055",
         "sto": "PAR",
         "sampling": 3,
-        "done": 3,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 3,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 29,
+        "no": 28,
         "sa": "CIBADAK",
         "pic": "WALUYO - 16760321",
         "sto": "PLR",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 30,
+        "no": 29,
         "sa": "PASIR MAUNG",
         "pic": "WAHYU HIDAYAT - 16932553",
         "sto": "PMU",
         "sampling": 2,
-        "done": 2,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 2,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
-        "no": 31,
+        "no": 30,
         "sa": "SUKABUMI",
         "pic": "FAUZAN ADZIMA - 16860876",
         "sto": "SKB",
-        "sampling": 10,
-        "done": 5,
-        "saldo": 5,
-        "qc": 50.0,
-        "ach": 50.0
+        "sampling": 9,
+        "done": 0,
+        "saldo": 9,
+        "qc": 0.0,
+        "ach": 0.0
+      },
+      {
+        "no": 31,
+        "sa": "PARUNG - SEMPLAK",
+        "pic": "HERI HERYANTO - 16881055",
+        "sto": "SPL",
+        "sampling": 3,
+        "done": 0,
+        "saldo": 3,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "no": 32,
-        "sa": "PARUNG - SEMPLAK",
-        "pic": "GIRI SUSENO - 16932542",
-        "sto": "SPL",
-        "sampling": 5,
-        "done": 5,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
-      },
-      {
-        "no": 33,
         "sa": "PASIR MAUNG",
         "pic": "WAHYU HIDAYAT - 16932553",
         "sto": "STL",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
+      },
+      {
+        "no": 33,
+        "sa": "CIBINONG",
+        "pic": "ROBI ALDI - 25970026",
+        "sto": "TJH",
+        "sampling": 1,
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       },
       {
         "no": 34,
@@ -2948,24 +2948,24 @@ const DATA = {
         "pic": "ROBI ALDI - 25970026",
         "sto": "TJH",
         "sampling": 1,
-        "done": 1,
-        "saldo": 0,
-        "qc": 100.0,
-        "ach": 100.0
+        "done": 0,
+        "saldo": 1,
+        "qc": 0.0,
+        "ach": 0.0
       }
     ],
     "details": [
       {
         "no": 1,
         "sto": "BJD",
-        "populasi_sept": 75,
+        "populasi_sept": 38,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
         "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
         "nok_hvc": 0,
         "nok_total": 0,
         "nok_history": 0,
@@ -2974,21 +2974,44 @@ const DATA = {
         "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
       },
       {
         "no": 2,
         "sto": "BOO",
-        "populasi_sept": 333,
+        "populasi_sept": 223,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 7,
+        "sudah": 0,
+        "belum": 7,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 7,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 3,
+        "sto": "CBD",
+        "populasi_sept": 114,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
         "sampling": 5,
-        "sudah": 5,
-        "belum": 0,
-        "ok": 5,
+        "sudah": 0,
+        "belum": 5,
+        "ok": 0,
         "nok_hvc": 0,
         "nok_total": 0,
         "nok_history": 0,
@@ -2997,297 +3020,44 @@ const DATA = {
         "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 3,
-        "sto": "CAU",
-        "populasi_sept": 17,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
       },
       {
         "no": 4,
-        "sto": "CBD",
-        "populasi_sept": 172,
+        "sto": "CBI",
+        "populasi_sept": 186,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
-        "sampling": 6,
-        "sudah": 3,
-        "belum": 3,
-        "ok": 3,
+        "sampling": 9,
+        "sudah": 0,
+        "belum": 9,
+        "ok": 0,
         "nok_hvc": 0,
         "nok_total": 0,
         "nok_history": 0,
-        "dispatch_sudah": 6,
+        "dispatch_sudah": 9,
         "dispatch_belum": 0,
         "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "pct_ujipetik": 50.0,
-        "pct_ok": 50.0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
         "status": "BELUM"
       },
       {
         "no": 5,
-        "sto": "CBI",
-        "populasi_sept": 231,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 8,
-        "sudah": 8,
-        "belum": 0,
-        "ok": 8,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 8,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 6,
         "sto": "CCR",
-        "populasi_sept": 65,
-        "undspec": 0,
-        "ffg": 1,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 7,
-        "sto": "CGD",
-        "populasi_sept": 21,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 8,
-        "sto": "CJU",
-        "populasi_sept": 19,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 9,
-        "sto": "CKB",
-        "populasi_sept": 26,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 10,
-        "sto": "CLS",
-        "populasi_sept": 154,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 5,
-        "sudah": 5,
-        "belum": 0,
-        "ok": 5,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 5,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 11,
-        "sto": "CMO",
-        "populasi_sept": 25,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 12,
-        "sto": "CPS",
-        "populasi_sept": 60,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 13,
-        "sto": "CRI",
-        "populasi_sept": 61,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 14,
-        "sto": "CSE",
-        "populasi_sept": 22,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 15,
-        "sto": "CSN",
-        "populasi_sept": 78,
+        "populasi_sept": 58,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
         "sampling": 3,
-        "sudah": 2,
-        "belum": 1,
-        "ok": 2,
+        "sudah": 0,
+        "belum": 3,
+        "ok": 0,
         "nok_hvc": 0,
         "nok_total": 0,
         "nok_history": 0,
@@ -3296,175 +3066,14 @@ const DATA = {
         "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "pct_ujipetik": 66.67,
-        "pct_ok": 66.67,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
         "status": "BELUM"
       },
       {
-        "no": 16,
-        "sto": "CSR",
-        "populasi_sept": 193,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 6,
-        "sudah": 6,
-        "belum": 0,
-        "ok": 6,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 6,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 17,
-        "sto": "CTR",
-        "populasi_sept": 24,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 18,
-        "sto": "CWI",
-        "populasi_sept": 117,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 4,
-        "sudah": 4,
-        "belum": 0,
-        "ok": 4,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 4,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 19,
-        "sto": "DMG",
-        "populasi_sept": 114,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 4,
-        "sudah": 4,
-        "belum": 0,
-        "ok": 4,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 4,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 20,
-        "sto": "GPI",
-        "populasi_sept": 26,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 1,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 21,
-        "sto": "JGL",
-        "populasi_sept": 47,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 22,
-        "sto": "JPK",
-        "populasi_sept": 67,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 23,
-        "sto": "JSA",
-        "populasi_sept": 29,
+        "no": 6,
+        "sto": "CGD",
+        "populasi_sept": 14,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
@@ -3485,223 +3094,16 @@ const DATA = {
         "status": "BELUM"
       },
       {
-        "no": 24,
-        "sto": "KHL",
-        "populasi_sept": 92,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 3,
-        "sudah": 3,
-        "belum": 0,
-        "ok": 3,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 3,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 25,
-        "sto": "KLU",
-        "populasi_sept": 51,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 26,
-        "sto": "LWL",
-        "populasi_sept": 120,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 4,
-        "sudah": 4,
-        "belum": 0,
-        "ok": 4,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 4,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 27,
-        "sto": "PAG",
-        "populasi_sept": 47,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 28,
-        "sto": "PAR",
-        "populasi_sept": 83,
-        "undspec": 0,
-        "ffg": 1,
-        "hvc": 0,
-        "sampling": 3,
-        "sudah": 3,
-        "belum": 0,
-        "ok": 3,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 3,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 29,
-        "sto": "PLR",
-        "populasi_sept": 48,
-        "undspec": 0,
-        "ffg": 1,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 30,
-        "sto": "PMU",
-        "populasi_sept": 57,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 2,
-        "sudah": 2,
-        "belum": 0,
-        "ok": 2,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 2,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 31,
-        "sto": "SKB",
-        "populasi_sept": 299,
-        "undspec": 0,
-        "ffg": 1,
-        "hvc": 0,
-        "sampling": 10,
-        "sudah": 5,
-        "belum": 5,
-        "ok": 5,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 10,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 1,
-        "pct_ujipetik": 50.0,
-        "pct_ok": 50.0,
-        "status": "BELUM"
-      },
-      {
-        "no": 32,
-        "sto": "SPL",
-        "populasi_sept": 140,
-        "undspec": 0,
-        "ffg": 0,
-        "hvc": 0,
-        "sampling": 5,
-        "sudah": 5,
-        "belum": 0,
-        "ok": 5,
-        "nok_hvc": 0,
-        "nok_total": 0,
-        "nok_history": 0,
-        "dispatch_sudah": 5,
-        "dispatch_belum": 0,
-        "eviden_proses": 0,
-        "eviden_belum_appr": 0,
-        "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
-      },
-      {
-        "no": 33,
-        "sto": "STL",
-        "populasi_sept": 32,
+        "no": 7,
+        "sto": "CJU",
+        "populasi_sept": 11,
         "undspec": 0,
         "ffg": 0,
         "hvc": 0,
         "sampling": 1,
-        "sudah": 1,
-        "belum": 0,
-        "ok": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
         "nok_hvc": 0,
         "nok_total": 0,
         "nok_history": 0,
@@ -3710,9 +3112,607 @@ const DATA = {
         "eviden_proses": 0,
         "eviden_belum_appr": 0,
         "eviden_return": 0,
-        "pct_ujipetik": 100.0,
-        "pct_ok": 100.0,
-        "status": "SUDAH"
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 8,
+        "sto": "CKB",
+        "populasi_sept": 16,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 9,
+        "sto": "CLS",
+        "populasi_sept": 90,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 4,
+        "sudah": 0,
+        "belum": 4,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 4,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 10,
+        "sto": "CMO",
+        "populasi_sept": 17,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 11,
+        "sto": "CPS",
+        "populasi_sept": 37,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 12,
+        "sto": "CRI",
+        "populasi_sept": 38,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 13,
+        "sto": "CSE",
+        "populasi_sept": 17,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 14,
+        "sto": "CSN",
+        "populasi_sept": 33,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 15,
+        "sto": "CSR",
+        "populasi_sept": 121,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 6,
+        "sudah": 0,
+        "belum": 6,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 6,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 16,
+        "sto": "CTR",
+        "populasi_sept": 16,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 17,
+        "sto": "CWI",
+        "populasi_sept": 101,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 5,
+        "sudah": 0,
+        "belum": 5,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 5,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 18,
+        "sto": "DMG",
+        "populasi_sept": 103,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 5,
+        "sudah": 0,
+        "belum": 5,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 5,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 19,
+        "sto": "GPI",
+        "populasi_sept": 38,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 20,
+        "sto": "JGL",
+        "populasi_sept": 34,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 21,
+        "sto": "JPK",
+        "populasi_sept": 48,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 22,
+        "sto": "JSA",
+        "populasi_sept": 15,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 23,
+        "sto": "KHL",
+        "populasi_sept": 47,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 24,
+        "sto": "KLU",
+        "populasi_sept": 44,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 25,
+        "sto": "LWL",
+        "populasi_sept": 78,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 4,
+        "sudah": 0,
+        "belum": 4,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 4,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 26,
+        "sto": "PAG",
+        "populasi_sept": 35,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 27,
+        "sto": "PAR",
+        "populasi_sept": 73,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 3,
+        "sudah": 0,
+        "belum": 3,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 3,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 28,
+        "sto": "PLR",
+        "populasi_sept": 39,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 29,
+        "sto": "PMU",
+        "populasi_sept": 45,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 2,
+        "sudah": 0,
+        "belum": 2,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 2,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 30,
+        "sto": "SKB",
+        "populasi_sept": 199,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 9,
+        "sudah": 0,
+        "belum": 9,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 9,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 31,
+        "sto": "SPL",
+        "populasi_sept": 70,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 3,
+        "sudah": 0,
+        "belum": 3,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 3,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 32,
+        "sto": "STL",
+        "populasi_sept": 24,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
+      },
+      {
+        "no": 33,
+        "sto": "TJH",
+        "populasi_sept": 16,
+        "undspec": 0,
+        "ffg": 0,
+        "hvc": 0,
+        "sampling": 1,
+        "sudah": 0,
+        "belum": 1,
+        "ok": 0,
+        "nok_hvc": 0,
+        "nok_total": 0,
+        "nok_history": 0,
+        "dispatch_sudah": 1,
+        "dispatch_belum": 0,
+        "eviden_proses": 0,
+        "eviden_belum_appr": 0,
+        "eviden_return": 0,
+        "pct_ujipetik": 0.0,
+        "pct_ok": 0.0,
+        "status": "BELUM"
       },
       {
         "no": 34,
@@ -4496,8 +4496,11 @@ function renderOverviewCharts() {
   const saContainer = document.getElementById('sa-matrix-container');
   if (saContainer && DATA.psb.sa_summary) {
     let saHtml = '';
+    let doneCount = 0;
+    let pendingCount = 0;
     DATA.psb.sa_summary.forEach(sa => {
       const isDone = sa.saldo === 0;
+      if (isDone) doneCount++; else pendingCount++;
       const tileClass = isDone ? 'done' : 'pending';
       const statusText = isDone ? '100% TUNTAS' : sa.saldo + ' Saldo';
       const badgeClass = isDone ? 'badge-success' : 'badge-danger';
@@ -4520,6 +4523,10 @@ function renderOverviewCharts() {
       `;
     });
     saContainer.innerHTML = saHtml;
+    const elDoneBadge = document.getElementById('sa-done-badge');
+    const elPendingBadge = document.getElementById('sa-pending-badge');
+    if (elDoneBadge) elDoneBadge.textContent = `${doneCount} SA Selesai (100%)`;
+    if (elPendingBadge) elPendingBadge.textContent = `${pendingCount} SA Tertinggal`;
   }
 }
 
@@ -5026,17 +5033,42 @@ async function syncGoogleSheetsData(silent = false) {
 
     if (newPsbSto.length > 0) {
       DATA.psb.sto_list = newPsbSto;
-      
-      // Deteksi baris TOTAL resmi di Google Sheet (baris 38/39)
+
+      // Parse SA summary dari tabel kanan Google Sheet (kolom M..R / index 12..17)
+      const newPsbSa = [];
+      for (let r = 4; r < Math.min(psbRows.length, 22); r++) {
+        const row = psbRows[r];
+        if (!row || !row.c) continue;
+        const saName = row.c[12] && row.c[12].v ? String(row.c[12].v).trim() : '';
+        if (saName && saName.toUpperCase() !== 'DISTRICT BOGOR' && saName.toUpperCase() !== 'SA') {
+          const sSamp = Number(row.c[13] && row.c[13].v) || 0;
+          const sDone = Number(row.c[14] && row.c[14].v) || 0;
+          const sSaldo = Number(row.c[15] && row.c[15].v) || 0;
+          const sQc = Number(row.c[16] && row.c[16].v) || 0;
+          const sAch = Number(row.c[17] && row.c[17].v) || 0;
+          newPsbSa.push({
+            sa: saName,
+            sampling: sSamp,
+            done: sDone,
+            saldo: sSaldo,
+            qc: Math.round(sQc * 10000) / 100,
+            ach: Math.round(sAch * 10000) / 100
+          });
+        }
+      }
+      if (newPsbSa.length > 0) DATA.psb.sa_summary = newPsbSa;
+
+      // Deteksi baris TOTAL resmi di Google Sheet (mendukung Done = 0 di awal bulan)
       let officialTotal = null;
       for (let r = psbRows.length - 1; r >= 30; r--) {
         const row = psbRows[r];
         if (!row || !row.c) continue;
-        const samp = Number(row.c[6] && row.c[6].v);
-        const done = Number(row.c[7] && row.c[7].v);
-        const saldo = Number(row.c[8] && row.c[8].v);
-        if (samp > 50 && done > 0) {
-          const qc = Number(row.c[9] && row.c[9].v) || (done / samp);
+        const stoCell = row.c[5] && row.c[5].v ? String(row.c[5].v).trim() : '';
+        const samp = (row.c[6] && row.c[6].v !== null && row.c[6].v !== undefined) ? Number(row.c[6].v) : NaN;
+        const done = (row.c[7] && row.c[7].v !== null && row.c[7].v !== undefined) ? Number(row.c[7].v) : 0;
+        const saldo = (row.c[8] && row.c[8].v !== null && row.c[8].v !== undefined) ? Number(row.c[8].v) : 0;
+        if (!stoCell && !isNaN(samp) && samp > 50) {
+          const qc = (row.c[9] && row.c[9].v !== null && row.c[9].v !== undefined) ? Number(row.c[9].v) : (samp > 0 ? done / samp : 0);
           officialTotal = {
             sampling: samp,
             done: done,
@@ -5068,7 +5100,7 @@ async function syncGoogleSheetsData(silent = false) {
 
     // Cache to localStorage
     try {
-      localStorage.setItem('uji_petik_live_cache_v3', JSON.stringify({ data: DATA, timestamp: Date.now() }));
+      localStorage.setItem('uji_petik_live_cache_v4', JSON.stringify({ data: DATA, timestamp: Date.now() }));
     } catch(e) {}
 
     // Update UI elements
@@ -5124,7 +5156,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // 1. Restore from localStorage cache if available
   try {
-    const cached = localStorage.getItem('uji_petik_live_cache_v3');
+    const cached = localStorage.getItem('uji_petik_live_cache_v4');
     if (cached) {
       const parsed = JSON.parse(cached);
       if (parsed && parsed.data) {
